@@ -1,0 +1,9 @@
+Data Cleaning:
+    Cleaning whitespace:
+        lstrip()
+        rstrip()
+        strip()
+
+    Clean cases:
+        lower()
+        upper()

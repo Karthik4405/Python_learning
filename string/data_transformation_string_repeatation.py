@@ -1,0 +1,1 @@
+print("ha"*5) #repeating the string 5 times

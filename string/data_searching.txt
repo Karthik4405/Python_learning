@@ -1,0 +1,5 @@
+data searching:
+    startswith()
+    endswith()
+    find()
+    in

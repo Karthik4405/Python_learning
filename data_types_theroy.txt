@@ -1,0 +1,14 @@
+What is data types?
+
+Data types:
+    Single values(Primitive datatypes):
+        int
+        str
+        float
+        bool
+        none
+    Multi Values:
+        list
+        tuple
+        dict
+        set

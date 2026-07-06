@@ -1,0 +1,3 @@
+Data extration:
+    Indexing if you want to extrat the single charcter from the string
+    Slicing if you want to extra the group of the character 

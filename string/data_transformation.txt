@@ -1,0 +1,4 @@
+data transformation:
+    split()
+    string repeatation
+    f-string 
